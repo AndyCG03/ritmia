@@ -1,7 +1,16 @@
-# Ritmia
-**Tus suscripciones, a tu ritmo.**
+<p align="center">
+  <img src="https://raw.githubusercontent.com/AndyCG03/andy_clemente_portfolio/main/public/projects/card-ritmia.webp" alt="Ritmia" width="100%">
+</p>
 
-App Flutter para Android, web e iOS con arquitectura por capas. Creada con el SDK local real: Flutter **3.47.7**, Dart **3.13.5**, Android SDK **36**. Proyecto independiente de Tumbo.
+<h1 align="center">Ritmia</h1>
+
+<p align="center">Tus suscripciones, a tu ritmo</p>
+
+<p align="center">
+  <a href="https://github.com/AndyCG03/ritmia/releases"><b>Descargar</b></a>
+</p>
+
+App Flutter para Android, web e iOS con arquitectura por capas. Creada con el SDK local real: Flutter **3.47.7**, Dart **3.13.5**, Android SDK **36**.
 
 <p align="center">
   <img src="docs/marketing/linkedin/home.png" width="300" alt="Pantalla principal de Ritmia" />
@@ -10,13 +19,16 @@ App Flutter para Android, web e iOS con arquitectura por capas. Creada con el SD
 </p>
 
 ## Descargar APK (Releases)
+
 Puedes descargar directamente el APK precompilado desde los [Releases de GitHub](https://github.com/AndyCG03/ritmia/releases).
 
 ## Probar en Android
+
 Es una versión local: no necesita cuenta y conserva los datos en el dispositivo de forma privada (local-first). Permite hasta cinco registros gratuitos en total.
 Instala el APK en tu dispositivo y activa las notificaciones desde Ajustes para recibir los avisos 3 y 1 día antes de cada renovación.
 
 ## Ejecutar
+
 ```powershell
 flutter pub get
 flutter run -d edge
@@ -24,8 +36,9 @@ flutter run -d <android-device-id>
 ```
 
 ## Incluido
+
 - Onboarding de tres pasos con Lotties originales y opción de reducir movimiento.
-- Logo PNG generado con IA, iconos de launcher y paleta coherente.
+- Logo, iconos de launcher y paleta coherente.
 - 214 marcas con buscador; SVG empaquetados, aproximadamente 214 KB en total.
 - Suscripciones gratis/de pago; importes enteros, siete monedas, categorías, notas, color y logo personalizado.
 - Renovaciones semanales, mensuales, trimestrales y anuales que respetan la fecha original.
@@ -40,6 +53,7 @@ flutter run -d <android-device-id>
 - Cola de recordatorios por correo del servidor, preparada para la extensión Trigger Email.
 
 ## Dos modos
+
 **Local** (por defecto) funciona sin Firebase y sin cuenta. Es el modo del APK inicial.
 
 **Cloud** utiliza Auth, Firestore, Storage y funciones desplegadas. La app Android fue registrada en **ritmia-app**, número **725132962702**, paquete **app.ritmia.ritmia**. Su configuración está en `config/firebase.local.android.json`, excluida de Git.
@@ -52,6 +66,7 @@ flutter build apk --debug --dart-define-from-file=config/firebase.local.android.
 Los datos locales y cloud son almacenes distintos; esta versión no migra registros automáticamente.
 
 ## Planes
+
 Gratis: cinco registros, incluidas pausadas y archivadas. Pro: sin límite de registros. Calendario, recordatorios, logos, idiomas y exportación disponibles en ambos. Las compras todavía no están implementadas; no hay botón que simule un cobro ni un desbloqueo local.
 
 **En esta versión Ritmia Pro está oculto.** La hoja de pago único, el aviso al llegar al límite y el interstitial "Pásate a Pro" siguen en el código (`lib/presentation/sheets/pro_sheet.dart`, `lib/services/billing_service.dart`) detrás del flag `RITMIA_PRO_ENABLED` (`lib/core/features.dart`). Para reactivarlos:
@@ -61,6 +76,7 @@ flutter run --dart-define=RITMIA_PRO_ENABLED=true
 ```
 
 ## Comprobar
+
 ```powershell
 flutter analyze
 flutter test
@@ -71,9 +87,17 @@ firebase.cmd emulators:exec --project demo-ritmia --only auth,firestore,function
 Para reproducir la compilación en esta PC, consulta `docs/ANDROID.md`: la red requiere certificados de Windows que Java no carga por defecto.
 
 ## Documentación
+
 - [Arquitectura y decisiones](docs/ARCHITECTURE.md)
 - [Configuración Firebase](docs/FIREBASE.md)
 - [Android y pruebas en teléfono](docs/ANDROID.md)
 - [Producto, planes y evolución](docs/PRODUCT.md)
 - [Identidad y recursos](docs/BRAND.md)
 - [Skill de ingeniería del proyecto](skills/subscription-engineering/SKILL.md)
+
+---
+
+<p align="center">
+  <sub>Desarrollado por <a href="https://andyclemente.com"><b>Andy Clemente Gago</b></a><br>
+  <a href="https://andyclemente.com">andyclemente.com</a> · <a href="https://github.com/AndyCG03">GitHub</a> · <a href="https://www.linkedin.com/in/andy-clemente-gago/">LinkedIn</a></sub>
+</p>
